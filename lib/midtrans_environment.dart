@@ -1,0 +1,4 @@
+enum MidtransEnvironment {
+  sandbox,
+  production,
+}
